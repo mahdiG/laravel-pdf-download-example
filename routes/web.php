@@ -15,5 +15,5 @@ Route::get('/stream', function () {
             flush();
             sleep(2); // Simulate delay between chunks...
         }
-    }, 200, ['X-Accel-Buffering' => 'no', 'Content-Type' => 'application/pdf']);
+    }, 200, ['X-Accel-Buffering' => 'no', 'Content-Type' => 'application/pdf', 'Content-Disposition' => 'attachment; filename="file name.jpg"']);
 });
